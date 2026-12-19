@@ -251,3 +251,21 @@ footer .boxs {
         flex-direction: column;
     }
 }
+
+/* Acessibilidade e responsividade (mobile) */
+a:focus-visible, button:focus-visible, label:focus-visible { outline: 3px solid #adf8a0; outline-offset: 2px; }
+img { max-width: 100%; height: auto; }
+.equipe { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+.integrante { flex: 1 1 200px; max-width: 280px; }
+@media (max-width: 768px) {
+    body { overflow-x: hidden; }
+    .barra { width: min(240px, 80vw); left: min(-240px, -80vw); }
+    #check:checked ~ .barra { left: 0; }
+    .conteiner, .logo, .equipe { max-width: 100%; padding-left: 12px; padding-right: 12px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.35rem; }
+}
+@media (max-width: 480px) {
+    .integrante { flex-basis: 100%; }
+    h1 { font-size: 1.35rem; }
+}
