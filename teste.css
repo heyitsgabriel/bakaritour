@@ -238,3 +238,22 @@ footer .boxs {
         flex-direction: column;
     }
 }
+
+/* Acessibilidade e responsividade (mobile): corrige larguras/margens
+   fixas grandes que quebravam a página no celular. */
+a:focus-visible, button:focus-visible, label:focus-visible { outline: 3px solid #253f62; outline-offset: 2px; }
+img, canvas { max-width: 100%; }
+@media (max-width: 768px) {
+    body { overflow-x: hidden; width: 100%; }
+    .barra { width: min(240px, 80vw); left: min(-240px, -80vw); }
+    #check:checked ~ .barra { left: 0; }
+    h4, h5, #check:checked ~ h4, #check:checked ~ h5 { margin-left: 0; margin-right: 0; text-align: center; }
+    h4 { font-size: 1.6rem; margin-top: 80px; }
+    h5 { font-size: 1.35rem; margin-top: 40px; }
+    footer { flex-direction: column; align-items: center; }
+    footer .boxs { width: min(320px, 100%); }
+}
+@media (max-width: 480px) {
+    h4 { font-size: 1.35rem; }
+    h5 { font-size: 1.15rem; }
+}
