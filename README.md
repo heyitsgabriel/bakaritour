@@ -1,4 +1,23 @@
-# bakaritour
-O Squad 1 do Senac formados por Rayssa Moura, Gabriel da Silva Rocha, Ramon Souza e Andre Carlos, tentamos fazer uma empresa de turismo com realidade virtual. Por falta de tempo e gestão nossa pois queriamos colocar uma imagem panorâmica e, apesar de ter conseguido, não tivemos tempo para fazer o resto e infelizmente o trabalho saiu mais ou menos e até incompleto, mas nós vamos tentar melhorar no futuro.
+# BakariTour
 
-Para ver, é só baixar e abrir a página index(nossa página principal) no seu navegador padrão ou entrar nesse link: https://bielkh.github.io/bakaritour/
+Site de uma agência de viagens fictícia com proposta de turismo em realidade virtual, criado em grupo pelo **Squad 1 do Senac** (Programadores Cariocas): Rayssa Moura, Gabriel da Silva Rocha, Ramon Souza e Andre Carlos.
+
+> Sendo bem honesto, como no README original: por falta de tempo e de gestão, o trabalho saiu incompleto — a ideia era incluir uma imagem panorâmica, e a gente não conseguiu terminar tudo. Fica aqui o registro do processo e do aprendizado em equipe. ✈️
+
+## Tecnologias
+
+- HTML
+- CSS
+- JavaScript
+
+## Como abrir
+
+```bash
+git clone https://github.com/heyitsgabriel/bakaritour.git
+```
+
+Depois, abra o arquivo `index.html` (página principal) no navegador.
+
+## Autores
+
+Rayssa Moura, Gabriel da Silva Rocha, Ramon Souza e Andre Carlos — Squad 1 do Senac.
