@@ -1,156 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BakariTour — Viagens em realidade virtual</title>
     <link rel="stylesheet" href="index.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bellota+Text&family=Silkscreen&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Sora&display=swap" rel="stylesheet">
-    <script src="script.js"></script>
-    <title>BakariTour</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Silkscreen&family=Bellota+Text&family=Sora&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
 </head>
-        <input type="checkbox" id="check">
-        <label for="check">
-            <ion-icon name="menu" id="btn"></ion-icon>
-            <ion-icon name="menu"id="cancel"></ion-icon>
-        </label>
-        <div class="barra">
-            <a href="index.html" class="active">
+<body>
+    <!-- Menu lateral (abre/fecha pelo checkbox) -->
+    <input type="checkbox" id="check">
+    <label for="check" aria-label="Abrir ou fechar o menu">
+        <ion-icon name="menu" id="btn"></ion-icon>
+        <ion-icon name="menu" id="cancel"></ion-icon>
+    </label>
+    <nav class="barra" aria-label="Navegação principal">
+        <a href="index.html" class="active">
             <ion-icon name="home-outline"></ion-icon>
             <span>Menu</span>
         </a>
-        <a href="teste.html" class="active">
-            <ion-icon name="glasses-outline"></ion-icon>
-            <span>Experiência RV</span>
+        <a href="sobrenos.html">
+            <ion-icon name="people-outline"></ion-icon>
+            <span>Sobre Nós</span>
         </a>
-        <a href="contacts.html" class="active">
-            <ion-icon name="chatbubbles-outline"></ion-icon>
-            <span>Contatos</span>
+        <a href="teste.html">
+            <ion-icon name="vr-cardboard"></ion-icon>
+            <span>Realidade Virtual</span>
         </a>
-        <a href="sobrenos.html" class="active">
-            <ion-icon name="help-outline"></ion-icon>
-            <span>Quem somos</span>
+        <a href="contacts.html">
+            <ion-icon name="call-outline"></ion-icon>
+            <span>Contato</span>
         </a>
-        </div>
-        <input type="checkbox" id="check">
-        <label for="check">
-            <ion-icon name="menu" id="btn"></ion-icon>
-            <ion-icon name="menu"id="cancel"></ion-icon>
-        </label>
-        <header>
-                <div class="header-block">
-                    <div class="slider">
-                        <div class="slides">
-                            <input type="radio" name="radio-btn" id="radio1">
-                            <input type="radio" name="radio-btn" id="radio2">
-                            <input type="radio" name="radio-btn" id="radio3">
+    </nav>
 
-                            <div class="slide first">
-                                <img src="./image/Home.png" alt="imagem 1">
-                            </div>
-                            <div class="slide">
-                                <img src="./image/Products.png" alt="imagem 2">
-                            </div>
-                            <div class="slide">
-                                <img src="./image/News.png" alt="imagem 3">
-                            </div>
-                          <!--imagens dos slides--> 
-                            <div class="navigation-auto">
-                                <div class="auto-btn1"></div>
-                                <div class="auto-btn2"></div>
-                                <div class="auto-btn3"></div>
-                            </div>
-                        </div>
-                        <div class="manual-navigation">
-                            <label for="radio1" class="manual-btn"></label>
-                            <label for="radio2" class="manual-btn"></label>
-                            <label for="radio3" class="manual-btn"></label>
-                        </div>
-                    </div>
+    <main>
+        <section class="slider" aria-label="Destinos em destaque">
+            <div class="slides">
+                <input type="radio" name="radio-btn" id="radio1" aria-label="Slide 1">
+                <input type="radio" name="radio-btn" id="radio2" aria-label="Slide 2">
+                <input type="radio" name="radio-btn" id="radio3" aria-label="Slide 3">
+                <input type="radio" name="radio-btn" id="radio4" aria-label="Slide 4">
+
+                <div class="slide first">
+                    <img src="imagens/a (1).png" alt="Paisagem de destino turístico em destaque">
                 </div>
-        </div>
-    </header>
-    <section class="catalog">
-        <div class="content">
-            <div class="title-wrapper-catalog">
-                <p>Viaje para onde quiser!</p>
-                <h3>Ofertas</h3>
+                <div class="slide">
+                    <img src="imagens/b (1).png" alt="Paisagem de destino turístico">
+                </div>
+                <div class="slide">
+                    <img src="imagens/c (1).png" alt="Paisagem de destino turístico">
+                </div>
+                <div class="slide">
+                    <img src="imagens/d (1).png" alt="Paisagem de destino turístico">
+                </div>
+
+                <div class="navigation-auto">
+                    <div class="auto-btn1"></div>
+                    <div class="auto-btn2"></div>
+                    <div class="auto-btn3"></div>
+                    <div class="auto-btn4"></div>
+                </div>
             </div>
-            <div class="filter-card">
-                <input type="text"
-                class="search-input" 
-                placeholder="escolha para onde ir"
-                />
-                <button class="search-button">Procurar</button>
+
+            <div class="manual-navigation">
+                <label for="radio1" class="manual-btn" aria-label="Ir para o slide 1"></label>
+                <label for="radio2" class="manual-btn" aria-label="Ir para o slide 2"></label>
+                <label for="radio3" class="manual-btn" aria-label="Ir para o slide 3"></label>
+                <label for="radio4" class="manual-btn" aria-label="Ir para o slide 4"></label>
             </div>
+        </section>
+
+        <section class="conteiner">
+            <div class="logo">
+                <img src="imagens/logo.png" alt="Logo da BakariTour">
+            </div>
+            <h1>Bem-vindo(a)!</h1>
+            <p>Descubra um mundo de viagens com a nossa agência de turismo especializada em realidade virtual! Nós oferecemos uma experiência única e imersiva, permitindo que você explore destinos incríveis sem sair de casa. Com tecnologia de ponta, nossos pacotes de viagem em realidade virtual proporcionam uma aventura inesquecível, com paisagens deslumbrantes e sensações realistas. Viaje para praias paradisíacas, montanhas majestosas e cidades históricas, tudo com a comodidade e segurança de estar em sua própria casa. Experimente agora mesmo e embarque nessa jornada virtual!</p>
+        </section>
+
+        <section class="catalogo" id="catalogo">
+            <div class="content">
+                <div class="title-wrapper-catalog">
+                    <p>Encontre o que você procura</p>
+                    <h3>Catálogo</h3>
+                </div>
+                <div class="filter-card">
+                    <label class="sr-only" for="busca">Buscar no catálogo</label>
+                    <input type="search" id="busca" class="search-input" placeholder="Escolha seu modelo favorito">
+                    <button type="button" class="search-button">Pesquisar</button>
+                </div>
+            </div>
+
             <div class="card-wrapper">
-                <div class="card-item">
+                <article class="card-item">
+                    <img src="imagens/oculusquest.png" alt="Óculos de realidade virtual Oculus Quest">
                     <div class="card-content">
-                    <img src="./image/45142202-4f59-421f-be17-8a0b34134dcd.png" alt="viagem">
-                        <h3>Pacote para a Europa</h3>
-                        <button type="button"><a href="#">Eu quero!</a></button>
+                        <h3>Oculus Quest</h3>
+                        <p>Os óculos Oculus Quest são um dispositivo de realidade virtual autônomo que permite aos usuários mergulhar em ambientes virtuais sem a necessidade de um computador ou console. Com controles sem fio e rastreamento de movimento, os usuários podem interagir com o ambiente virtual de forma natural e intuitiva. O Oculus Quest é popular para jogos, entretenimento e experiências imersivas.</p>
+                        <a class="btn" href="#">Eu quero!</a>
                     </div>
-                        </div>
-                        <div class="card-item">
-                            <div class="card-content">
-                            <img src="./image/jamaica.png" alt="viagem">
-                                <h3>Pacote para a Jamaica</h3>
-                                <button type="button"><a href="#">Eu quero!</a></button>
-                            </div>
-                            </div>
-                                <div class="card-item">
-                                    <div class="card-content">
-                                    <img src="./image/asia.png" alt="viagem">
-                                        <h3>Pacote para a Ásia</h3>
-                                        <button type="button"><a href="#">Eu quero!</a></button>
-                                    </div>
-                                    </div>
-                                        <div class="card-item">
-                                            <div class="card-content">
-                                            <img src="./image/egito.png" alt="viagem">
-                                                <h3>Pacote para o Egito</h3>
-                                                <button type="button"><a href="#">Eu quero!</a></button>
-                                            </div>
-                                            </div>
-                                                <div class="card-item">
-                                                    <div class="card-content">
-                                                    <img src="./image/praias brasil.png" alt="viagem">
-                                                        <h3>Pacote para as Praias Brasileiras</h3>
-                                                    <button type="button"><a href="#">Eu quero!</a></button>
-                                                </div>
-                                                </div>
-                                                <div class="card-item">
-                                                    <div class="card-content">
-                                                    <img src="./image/usa.png" alt="viagem">
-                                                        <h3>Pacote para os Estados Unidos</h3>
-                                                        <button type="button"><a href="#">Eu quero!</a></button>
-                                                </div>
-                                                </div>
-                </div>
+                </article>
+                <article class="card-item">
+                    <img src="imagens/oculusquest2.png" alt="Óculos de realidade virtual Oculus Quest 2">
+                    <div class="card-content">
+                        <h3>Oculus Quest 2</h3>
+                        <p>O Oculus Quest 2 é um dispositivo de realidade virtual autônomo desenvolvido pela Meta (anteriormente conhecida como Facebook). Ele oferece uma experiência imersiva sem a necessidade de um PC ou console, permitindo que os usuários joguem jogos, assistam a filmes e explorem ambientes virtuais com controles sem fio e rastreamento de movimento. É uma evolução do Oculus Quest original, com melhor desempenho, resolução e conforto.</p>
+                        <a class="btn" href="#">Eu quero!</a>
+                    </div>
+                </article>
+                <article class="card-item">
+                    <img src="imagens/vrshinecon.png" alt="Óculos de realidade virtual VR Shinecon">
+                    <div class="card-content">
+                        <h3>VR Shinecon</h3>
+                        <p>Os óculos de realidade virtual VR Shinecon são um dispositivo acessível que permite aos usuários experimentar conteúdo de realidade virtual usando seus smartphones. Com um design confortável e ajustável, os óculos oferecem uma experiência imersiva com uma ampla visão de campo e foco ajustável. Eles são compatíveis com uma variedade de smartphones e são ideais para jogos, filmes e vídeos em 360 graus.</p>
+                        <a class="btn" href="#">Eu quero!</a>
+                    </div>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
+
     <footer>
-        <div class="boxs">
-            <h2>Início</h2>
-            <ul>
-                <li><a href="./index.html">Home</a></li>
-                <li><a href="./teste.html">Experiência	RV</a></li>
-                <li><a href="./contacts.html">Contatos</a></li>
-                <li><a href="./sobrenos.html">Quem somos</a></li>
-            </ul>
-        </div>
+        <p>Desenvolvido pelo Squad 1 do Senac — BakariTour</p>
     </footer>
-<body>
-    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </body>
 </html>
