@@ -4,70 +4,81 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BakariTour — Contato</title>
     <link rel="stylesheet" href="contacts.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Sora&display=swap" rel="stylesheet">
-    <!-- defer: o HTML carrega primeiro, depois o JavaScript executa -->
-    <script src="contacts.js" defer></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora&display=swap" rel="stylesheet">
+<script src="contacts.js" defer>/*defer faz o html carregar primeiro depois executa java*/</script>
+    
+<title>Contatos</title>
 </head>
 <body>
     <input type="checkbox" id="check">
-    <label for="check" aria-label="Abrir ou fechar o menu">
-        <ion-icon name="menu" id="btn"></ion-icon>
-        <ion-icon name="menu" id="cancel"></ion-icon>
-    </label>
-    <nav class="barra" aria-label="Navegação principal">
-        <a href="index.html">
+        <label for="check">
+            <ion-icon name="menu" id="btn"></ion-icon>
+            <ion-icon name="menu"id="cancel"></ion-icon>
+        </label>
+        <div class="barra">
+            <a href="index.html" class="active">
             <ion-icon name="home-outline"></ion-icon>
             <span>Menu</span>
         </a>
-        <a href="teste.html">
+        <a href="teste.html" class="active">
             <ion-icon name="glasses-outline"></ion-icon>
             <span>Experiência RV</span>
         </a>
-        <a href="contacts.html" class="active" aria-current="page">
+        <a href="contacts.html" class="active">
             <ion-icon name="chatbubbles-outline"></ion-icon>
             <span>Contatos</span>
         </a>
-        <a href="sobrenos.html">
-            <ion-icon name="people-outline"></ion-icon>
-            <span>Sobre Nós</span>
+        <a href="sobrenos.html" class="active">
+            <ion-icon name="help-outline"></ion-icon>
+            <span>Quem somos</span>
         </a>
-    </nav>
+        </div>
+        <input type="checkbox" id="check">
+        <label for="check">
+            <ion-icon name="menu" id="btn"></ion-icon>
+            <ion-icon name="menu"id="cancel"></ion-icon>
+        </label>
 
-    <main class="container">
-        <form class="formulario" id="formulario">
-            <h1 class="titulo">Entre em contato</h1>
-            <p class="descricao">Envie suas informações</p>
-            <div class="box">
-                <div class="inputs">
-                    <label class="sr-only" for="nome">Nome</label>
-                    <input type="text" id="nome" name="nome" placeholder="Nome" autocomplete="name">
-                    <label class="sr-only" for="email">E-mail</label>
-                    <input type="email" id="email" name="email" placeholder="Email" autocomplete="email">
-                    <label class="sr-only" for="assunto">Assunto</label>
-                    <input type="text" id="assunto" name="assunto" placeholder="Assunto">
-                </div>
-            </div>
-            <div class="mensagem">
-                <label class="sr-only" for="mensagem">Mensagem</label>
-                <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" rows="7" cols="70"></textarea>
-            </div>
-            <button type="button" class="botao" id="btnEnviar" aria-label="Enviar mensagem">Enviar</button>
-            <div class="contato">
-                <p>Horário de atendimento: de segunda a sexta-feira, das 9h às 18h.</p>
-                <p>Endereço: Rua das Flores, 123 - Rio de Janeiro/RJ</p>
-            </div>
-        </form>
-    </main>
+<hr>
 
-    <footer class="rodape">
-        <p>Desenvolvido pelo Squad 1 do Senac — BakariTour</p>
-    </footer>
 
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+<center><form id="comentarios" action="" method="get">
+     <div class="caixadial"> 
+    <label for="nome">Nome:</em></label>
+    <input type="text" id=nome placeholder="Digite seu nome" name="nome" required>
+</div><br>
+<div class="caixadial2"> 
+    <label for="email">E-mail:</label>
+    <input type="email" id='email' placeholder="Digite seu E-mail" name="email" required>
+</div><br>
+<div class="caixadial2"> 
+    <label for="texto">Fale Conosco:</label>
+    <input id="texto" placeholder="escreva para nossa equipe" maxlength="500" name="texto" required>
+</div><br>
+<input type="submit" id="send" value="enviar"> 
+</form></center>
+
+<center><img class="akihabara" src="./image/Contatos.jpg" width="200"px height="200"px></center></div>
+<footer>
+    <div class="boxs">
+        <h2>Início</h2>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./teste.html">Experiência	RV</a></li>
+            <li><a href="./contacts.html">Contatos</a></li>
+            <li><a href="./sobrenos.html">Quem somos</a></li>
+        </ul>
+    </div>
+</footer>
 </body>
 </html>

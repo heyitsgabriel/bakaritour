@@ -1,37 +1,47 @@
-// Validação simples do formulário de contato.
-// Mantém o comportamento original: alertas para nome/e-mail inválidos
-// e registro dos valores no console.
-const btn = document.querySelector('#btnEnviar');
 
-if (btn) {
-    btn.addEventListener('click', function (e) {
-        e.preventDefault(); // bloqueia o envio
 
-        const nome = document.querySelector('#nome');
-        const valorNome = nome ? nome.value.trim() : '';
+const btn = document.querySelector("#send");
+/* Cria botao enviar selecionando o que quer enviar*/
+btn.addEventListener("click", function(e) {
+    e.preventDefault();/* bloqueia o envio*/
 
-        if (valorNome !== '') {
-            console.log(valorNome);
-        } else {
-            alert('Você precisa escrever seu nome');
-        }
+    const name = document.querySelector("#nome");   /* chama o elemento desejado*/
+    const value = name.value;                       /* muda para elemento valido*/
+    function checknome(value){
+        if (value != " " ){
+            console.log(value)/* faz o elemento aparecer no console*/
+        }    else {
+            alert ('Você precisa escrever seu nome')
+        }                 
+    }
+checknome(value);
 
-        const email = document.querySelector('#email');
-        const valorEmail = email ? email.value.trim() : '';
 
-        if (valorEmail.includes('@') && valorEmail.includes('.com')) {
-            console.log(valorEmail);
-        } else {
-            alert('Você precisa de um e-mail válido');
-        }
-
-        const mensagem = document.querySelector('#mensagem');
-        const valorMensagem = mensagem ? mensagem.value.trim() : '';
-
-        if (valorMensagem !== '') {
-            console.log(valorMensagem);
-        } else {
-            alert('Você precisa escrever uma mensagem');
-        }
-    });
+    const Email =document.querySelector("#email");
+    const valuemail = Email.value;
+    function InputANDcheck(valuemail){
+    if (valuemail.includes('@') && valuemail.includes('.com')){
+        console.log(valuemail)
+    }    else {
+        alert ('Você precisa de um e-mail válido')
+    }
 }
+InputANDcheck(valuemail) /*função valida e-mail*/;
+
+
+    const Texto= document.querySelector("#texto");
+    const valuetexto = Texto.value
+    console.log(valuetexto);
+    function checktexto(valuetexto){
+        if (valuetexto != "" ){
+            alert (' Obrigado por nos escrever.')
+        }    else {
+            alert ('Você precisa escrever seu nome')
+        }
+}
+checknome(valuetexto);
+
+}
+);
+
+ 

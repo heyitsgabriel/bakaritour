@@ -179,22 +179,3 @@ img { /*elementos da imagem principal*/
                 flex-direction: column;
             }
         }
-
-/* Acessibilidade e responsividade (mobile) */
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
-a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, label:focus-visible { outline: 3px solid #253f62; outline-offset: 2px; }
-img { max-width: 100%; height: auto; }
-@media (max-width: 768px) {
-    body { overflow-x: hidden; }
-    .barra { width: min(240px, 80vw); left: min(-240px, -80vw); }
-    #check:checked ~ .barra { left: 0; }
-    .container, .formulario, .box, .inputs, .mensagem { max-width: 100%; }
-    input, textarea, button { max-width: 100%; }
-    textarea { width: 100%; }
-    h1 { font-size: 1.6rem; }
-}
-@media (max-width: 480px) {
-    body { padding-left: 8px; padding-right: 8px; }
-    h1 { font-size: 1.35rem; }
-    .botao { width: 100%; }
-}

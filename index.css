@@ -2,50 +2,20 @@
     --azul: #253f62;
     --verde: #adf8a0;
 }
-
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
-
-body {
-    overflow-x: hidden;
-}
-
-img {
-    max-width: 100%;
-}
-
-.sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-}
-
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-label:focus-visible {
-    outline: 3px solid var(--azul);
-    outline-offset: 2px;
-}
-
-/* Essa barra foi feita com checkbox para mostrar e esconder
-   ela quando o botão for clicado. */
+/*essa barra foi feita com checkbox para mostrar e esconder ela quando o botão for clicado*/
 .barra {
     position: fixed;
-    width: min(240px, 80vw);
-    left: min(-240px, -80vw);
+    width: 240px;
+    left: -240px;
     height: 100%;
     background: var(--verde);
     transition: all .5s ease;
-    z-index: 10;
 }
-
+/*os atributos da barra vão estar logo abiaxo como fonte, display e tudo mais*/
 .barra h1 {
     font-size: 28px;
     color: var(--azul);
@@ -56,396 +26,359 @@ label:focus-visible {
     font-family: 'Sora', sans-serif;
 }
 
-.barra a {
+.barra a{
     display: block;
-    height: 100%;
+    height: 65px;
     width: 100%;
+    color: var(--verde);
     line-height: 65px;
-    font-size: 20px;
-    color: var(--azul);
-    padding-left: 40px;
+    padding-left: 30px;
     box-sizing: border-box;
-    border-top: 1px solid rgba(255, 255, 255, .1);
     border-bottom: 1px solid black;
-    transition: .4s;
+    border-left: 5px solid transparent;
     font-family: 'Sora', sans-serif;
+    transition: all .5s ease;
+}
+/* aqui é quando estiver ativo e você passar o mouse nos botões do menu*/
+a.active,a:hover{
+    border-left: 5px solid --azul;
+    color: var(--azul);
     text-decoration: none;
 }
-
-.barra a:hover,
-.barra a.active {
-    padding-left: 50px;
-}
-
-.barra a ion-icon {
+/*estilização dos ícones do menu*/
+.barra a ion-icons {
+    font-size: 23px;
     margin-right: 16px;
 }
+.barra a span{
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+/* aqui eu coloquei pra checkbox ficar invisivel pois fica feio de outra forma*/
 
 #check {
     display: none;
 }
-
-label #btn,
-label #cancel {
-    position: absolute;
+/* quando o menu for clicado, a barra é mostrada mas o menu continua ali do lado
+para você pode fechar o menu novamente se assim desejar*/
+label #btn,label #cancel{
+    position: fixed;
     cursor: pointer;
-    background: var(--verde);
-    border-radius: 3px;
-}
-
-label #btn {
-    left: 40px;
-    top: 25px;
-    font-size: 35px;
-    color: var(--azul);
-    padding: 6px 12px;
-    transition: all .5s;
-}
-
-label #cancel {
-    z-index: 1111;
-    left: min(-195px, -80vw);
-    top: 17px;
-    font-size: 30px;
-    color: var(--azul);
-    padding: 4px 9px;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid white;
+    margin: 15px 30px;
+    font-size: 28px;
+    background: black;
+    height: 45px;
+    width: 45px;
+    text-align: center;
+    line-height: 45px;
     transition: all .5s ease;
 }
 
+label #cancel {
+    opacity: 0;
+}
 #check:checked ~ .barra {
     left: 0;
 }
-
-#check:checked ~ label #btn {
-    left: 250px;
-    opacity: 0;
-    pointer-events: none;
+#check:checked ~ label #btn{
+    margin-left: 245px;
 }
-
-#check:checked ~ label #cancel {
-    left: 195px;
-}
-
-/* Slider */
-.slider {
-    margin: 0 auto;
-    width: min(800px, 100%);
-    height: auto;
-    aspect-ratio: 8 / 5;
-    overflow: hidden;
-}
-
-.slides {
-    width: 400%;
-    height: 100%;
-    display: flex;
-}
-
-.slides input {
-    display: none;
-}
-
-.slide {
-    width: 25%;
-    position: relative;
-    transition: 2s;
-}
-
-.slide img {
+html, 
+body {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    overflow-x: hidden;
+    font-family: 'Open Sans', sans-serif;
+
 }
 
-.manual-navigation {
-    position: absolute;
-    width: min(800px, 100%);
-    margin-top: -40px;
-    display: flex;
-    justify-content: center;
-}
-
-.manual-btn {
-    border: 2px solid #ffffff;
-    padding: 5px;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: 1s;
-}
-
-.manual-btn:not(:last-child) {
-    margin-right: 40px;
-}
-
-.manual-btn:hover {
-    background-color: #ffffff;
-}
-
-#radio1:checked ~ .first {
-    margin-left: 0;
-}
-
-#radio2:checked ~ .first {
-    margin-left: -25%;
-}
-
-#radio3:checked ~ .first {
-    margin-left: -50%;
-}
-
-#radio4:checked ~ .first {
-    margin-left: -75%;
-}
-
-.navigation-auto div {
-    border: 2px solid #20a6ff;
-    padding: 5px;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: 1s;
-}
-
-.navigation-auto {
-    position: absolute;
-    width: min(800px, 100%);
-    margin-top: 460px;
-    display: flex;
-    justify-content: center;
-}
-
-.navigation-auto div:not(:last-child) {
-    margin-right: 40px;
-}
-
-#radio1:checked ~ .navigation-auto .auto-btn1,
-#radio2:checked ~ .navigation-auto .auto-btn2,
-#radio3:checked ~ .navigation-auto .auto-btn3,
-#radio4:checked ~ .navigation-auto .auto-btn4 {
-    background-color: #ffffff;
-}
-
-/* Catálogo */
-section.catalogo {
+header {
+    width: 100%;
+    height: 600px;
     background: var(--azul);
-    width: 100%;
-    padding: 100px 20px;
 }
 
 .content {
     max-width: 1000px;
-    min-width: min(300px, 100%);
+    min-width: 300px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     padding: 10px;
 }
-
-.title-wrapper-catalog {
-    margin-bottom: 50px;
+/*era pra estar tendo um bloco branco no slider, mas por algum motivo não tá indo*/
+.content .header-block {
+    max-width: 1000px;
+    min-width: 300px;
+    height: 450px;
+    background: var(--azul);
+    border-radius: 8px;
+    box-shadow: 1px 0px 10px 0px rgba(0, 0, 0, 0.5);
+    -webkit-box-shadow: 1px 0px 10px 0px rgba(0, 0, 0, 0.5);
+    -moz-box-shadow: 1px 0px 10px 0px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 10;
+    padding: 10px;
 }
-
-.filter-card {
-    width: min(980px, 100%);
+/*aqui começa o slider de imagem, fiz ele bem simples*/
+.slider {
+    margin: 25px auto;
+    width: 800px;
+    height: 400px;
+    overflow: hidden;
+}
+.slides {
+    width: 400%;
+    height: 400px;
+    display: flex;
+}
+.slides input{
+    display: none;
+}
+.slide {
+    width: 25%;
+    position: relative;
+    transition: 1s;
+}
+.slide img{
+    width: 800px;
+}
+/*aqui começa a navegação do slide, os botões e tudo mais e como ele vai
+trocando as imagens quando os botões forem pressionados*/
+.manual-navigation {
+    position: absolute;
+    width: 800px;
+    margin-top: -40px;
+    display: flex;
+    justify-content: center;
+}
+.manual-btn {
+    border: 2px solid #ffff;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.manual-btn:not(:last-child){
+    margin-right: 40px;
+}
+.manual-btn:hover{
+    background-color: #ffff;
+}
+/* o checked aqui funciona para trocar as imagens de uma para outra*/
+#radio1:checked ~ .first{
+    margin-left: 0;
+}
+#radio2:checked ~ .first{
+    margin-left: -25%;
+}
+#radio3:checked ~ .first{
+    margin-left: -50%;
+}
+/*aqui era pra estar funcionando o slide automaticamente, mas não conseguimos*/
+.navigation-auto div{
+    border: 2px solid #20a6ff;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.navigation-auto{
+    position: absolute;
+    width: 800px;
+    margin-top: 360px;
+    display: flex;
+    justify-content: center;
+}
+.navigation-auto div:not(:last-child){
+    margin-right: 40px
+}
+/*esses são os botões dos slides para trocar de imagem*/
+#radio1:checked ~ .navigation-auto .auto-btn1{
+    background-color: #ffff;
+}
+#radio2:checked ~ .navigation-auto .auto-btn2{
+    background-color: var(--azul);
+}
+#radio3:checked ~ .navigation-auto .auto-btn3{
+    background-color: #ffff;
+}
+/* aqui é a esitlização do catálago de viagens*/
+.card-item {
+    display: grid;
+    grid-template-columns:auto auto auto auto;
+    height: 400px;
+    border-radius: 25px;
+    background-color: #253f62;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+section .catalog {
+    width: 1500px;
+    padding: 100px;
+}
+section .filter-card {
+    width: 1000px;
     height: 150px;
-    background: #253f62;
+    background-color: rgb(241, 241, 241);
     border-radius: 8px;
     margin: 0 auto;
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 10px;
 }
-
 .search-input {
-    width: min(700px, 100%);
+    width: 700px;
     height: 50px;
     border: none;
-    border-radius: 4px 0 0 4px;
+    border-radius: 4px 0px 0px 4px;
     text-indent: 10px;
 }
-
 .search-button {
     width: 150px;
     height: 50px;
-    border-radius: 0 4px 4px 0;
+    border-radius: 0px 4px 4px 0px;
     border: none;
-    background: #adf8a0;
-    color: #253f62;
+    background: var(--azul);
+    color: white;
     cursor: pointer;
     font-size: 1.1em;
     transition: 0.2s ease;
+    transform: translateY(-10%);
 }
-
-.search-button:hover {
-    background: #85d875;
-    color: #ffffff;
+.search-button:hover{
+    background: var(--verde);
+    color: var(--azul);
 }
-
-.title-wrapper-catalog p {
-    color: white;
+.title-wrapper-catalog {
+    margin-top: 200px;
+    padding-bottom: 20px;   
 }
-
-.title-wrapper-catalog h3 {
-    color: white;
-}
-
-.card-wrapper {
-    max-width: 1000px;
+section .card-wrapper {
+    width: 1300px;
     height: 100%;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
-    grid-gap: 30px;
-    padding-top: 50px;
-    margin: 0 auto;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-column-gap: 20px;
+    grid-row-gap: 40px;
+    padding: 50px;
+    transform: translateX(-12%);
 }
-
-.card-item {
-    height: 400px;
-    background: #adf8a0;
-    border-radius: 8px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-around;
+h3 {
+    color: white;
 }
-
-.card-content {
-    height: 40%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-around;
+button {
+    font-family: 'Sora', sans-serif;
+    color: black;
+    background-color: white;
+    width: 100px;
+    height: 30px;
+    margin-top: 10px;
+    border-radius: 200px;
 }
-
-.card-item img {
-    width: 85%;
-}
-
-.card-item h4 {
-    width: 90%;
-}
-
-.card-item p {
-    width: 90%;
-    font-style: italic;
-    color: #253f62;
-}
-
-.card-content button,
-.card-content a.btn {
-    width: 90%;
-    padding: 15px 0;
-    border: none;
-    background: #253f62;
-    border-radius: 4px;
-    color: #ffffff;
-    font-weight: bold;
-    font-size: 1.1em;
-    cursor: pointer;
-    transition: 0.3s ease;
-    margin-bottom: 10px;
-    text-align: center;
+a {
     text-decoration: none;
 }
-
-.card-content button:hover,
-.card-content a.btn:hover {
-    background: #ffffff;
-    color: #253f62;
-}
-
 footer {
     width: 100%;
-    height: 250px;
-}
-
-.conteiner {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
+    min-height: 250px;
+    background: var(--azul);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
     text-align: center;
+}
+footer .boxs {
+    width: 320px;
+    min-height: 150px;
     padding: 20px;
 }
-
-.logo img {
-    max-width: 200px;
-}
-
-.conteiner h1 {
-    font-size: 36px;
+.boxs h2{
+    color: white;
     margin-bottom: 20px;
 }
+.boxs ul li {
+    margin: 10px 0px;
+    list-style: none;
 
-.conteiner p {
-    font-size: 18px;
-    line-height: 1.5;
 }
-
-/* Tentamos fazer responsivo, mas não conseguimos 100% na época;
-   regras abaixo corrigem o mobile sem mudar o desktop. */
-@media (max-width: 768px) {
-    label #btn {
-        left: 16px;
-        top: 16px;
-    }
-
-    .slider {
-        aspect-ratio: 4 / 3;
-    }
-
-    .manual-navigation {
-        margin-top: -32px;
-    }
-
-    .manual-btn:not(:last-child),
-    .navigation-auto div:not(:last-child) {
-        margin-right: 16px;
-    }
-
-    section.catalogo {
-        padding: 48px 12px;
-    }
-
-    .filter-card {
-        height: auto;
+.boxs ul li a {
+    color: #ddd;
+    text-decoration: none;
+}
+.boxs ul li a:hover {
+    color: var(--verde);
+}
+/*tentamos fazer responsivo, mas não conseguimos e não fazemos ideia do porquê*/
+@media(max-width: 950px)
+{
+    footer{
         flex-direction: column;
     }
-
-    .search-input,
-    .search-button {
-        width: 100%;
-        border-radius: 4px;
+}
+@media screen and (max-width: 1024px) {
+    html, body, .header-block, .barra, .lista, .content, .check,
+    .slides, .slider {
+        width: 50%;
     }
-
-    .conteiner h1 {
-        font-size: 28px;
-    }
-
-    .conteiner p {
-        font-size: 16px;
+}
+@media(max-width: 860px){
+    .barra{
+        height: auto;
+        width: 70px;
+        left: 0;
     }
 }
 
+@media(max-width: 860p){
+        .barra{
+            height: auto;
+            width: 70px;
+            left: 0;
+            margin: 100px 0;
+        }
+    h1, #btn, #cancel{
+        display: none;
+    }
+    span{
+        position: absolute;
+        margin-left: 23px;
+        opacity: 0;
+        visibility: hidden;
+
+    }
+    .barra a{
+        height: 60px;
+    }
+    .barra a ion-icons{
+        margin-left: -10px;
+    }
+    a:hover {
+        width: 200px;
+        background: inherit;
+    }
+    .barra a:hover span{
+        opacity: 1;
+        visibility: hidden;
+    }
+    
+}
+
+
+/* Responsividade (mobile): sem rolagem horizontal nem sobreposição,
+   preservando o visual no desktop. */
+* { box-sizing: border-box; }
+html, body { overflow-x: hidden; }
+img, iframe, video { max-width: 100%; height: auto; }
+@media (max-width: 768px) {
+    .barra { width: min(240px, 80vw); }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+}
 @media (max-width: 480px) {
-    .barra a {
-        font-size: 18px;
-        padding-left: 24px;
-    }
-
-    .card-wrapper {
-        grid-template-columns: 1fr;
-    }
-
-    .card-item {
-        height: auto;
-        min-height: 400px;
-        padding: 16px 0;
-    }
-
-    .conteiner h1 {
-        font-size: 24px;
-    }
+    h1 { font-size: 1.5rem; }
 }
