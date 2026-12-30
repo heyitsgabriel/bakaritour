@@ -1,156 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bellota+Text&family=Silkscreen&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Sora&display=swap" rel="stylesheet">
-    <script src="script.js"></script>
-    <title>BakariTour</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BakariTour — agência de viagens com experiência em realidade virtual. Viaje para onde quiser!">
+  <title>BakariTour — Viaje para onde quiser!</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-        <input type="checkbox" id="check">
-        <label for="check">
-            <ion-icon name="menu" id="btn"></ion-icon>
-            <ion-icon name="menu"id="cancel"></ion-icon>
-        </label>
-        <div class="barra">
-            <a href="index.html" class="active">
-            <ion-icon name="home-outline"></ion-icon>
-            <span>Menu</span>
-        </a>
-        <a href="teste.html" class="active">
-            <ion-icon name="glasses-outline"></ion-icon>
-            <span>Experiência RV</span>
-        </a>
-        <a href="contacts.html" class="active">
-            <ion-icon name="chatbubbles-outline"></ion-icon>
-            <span>Contatos</span>
-        </a>
-        <a href="sobrenos.html" class="active">
-            <ion-icon name="help-outline"></ion-icon>
-            <span>Quem somos</span>
-        </a>
-        </div>
-        <input type="checkbox" id="check">
-        <label for="check">
-            <ion-icon name="menu" id="btn"></ion-icon>
-            <ion-icon name="menu"id="cancel"></ion-icon>
-        </label>
-        <header>
-                <div class="header-block">
-                    <div class="slider">
-                        <div class="slides">
-                            <input type="radio" name="radio-btn" id="radio1">
-                            <input type="radio" name="radio-btn" id="radio2">
-                            <input type="radio" name="radio-btn" id="radio3">
-
-                            <div class="slide first">
-                                <img src="./image/Home.png" alt="imagem 1">
-                            </div>
-                            <div class="slide">
-                                <img src="./image/Products.png" alt="imagem 2">
-                            </div>
-                            <div class="slide">
-                                <img src="./image/News.png" alt="imagem 3">
-                            </div>
-                          <!--imagens dos slides--> 
-                            <div class="navigation-auto">
-                                <div class="auto-btn1"></div>
-                                <div class="auto-btn2"></div>
-                                <div class="auto-btn3"></div>
-                            </div>
-                        </div>
-                        <div class="manual-navigation">
-                            <label for="radio1" class="manual-btn"></label>
-                            <label for="radio2" class="manual-btn"></label>
-                            <label for="radio3" class="manual-btn"></label>
-                        </div>
-                    </div>
-                </div>
-        </div>
-    </header>
-    <section class="catalog">
-        <div class="content">
-            <div class="title-wrapper-catalog">
-                <p>Viaje para onde quiser!</p>
-                <h3>Ofertas</h3>
-            </div>
-            <div class="filter-card">
-                <input type="text"
-                class="search-input" 
-                placeholder="escolha para onde ir"
-                />
-                <button class="search-button">Procurar</button>
-            </div>
-            <div class="card-wrapper">
-                <div class="card-item">
-                    <div class="card-content">
-                    <img src="./image/45142202-4f59-421f-be17-8a0b34134dcd.png" alt="viagem">
-                        <h3>Pacote para a Europa</h3>
-                        <button type="button"><a href="#">Eu quero!</a></button>
-                    </div>
-                        </div>
-                        <div class="card-item">
-                            <div class="card-content">
-                            <img src="./image/jamaica.png" alt="viagem">
-                                <h3>Pacote para a Jamaica</h3>
-                                <button type="button"><a href="#">Eu quero!</a></button>
-                            </div>
-                            </div>
-                                <div class="card-item">
-                                    <div class="card-content">
-                                    <img src="./image/asia.png" alt="viagem">
-                                        <h3>Pacote para a Ásia</h3>
-                                        <button type="button"><a href="#">Eu quero!</a></button>
-                                    </div>
-                                    </div>
-                                        <div class="card-item">
-                                            <div class="card-content">
-                                            <img src="./image/egito.png" alt="viagem">
-                                                <h3>Pacote para o Egito</h3>
-                                                <button type="button"><a href="#">Eu quero!</a></button>
-                                            </div>
-                                            </div>
-                                                <div class="card-item">
-                                                    <div class="card-content">
-                                                    <img src="./image/praias brasil.png" alt="viagem">
-                                                        <h3>Pacote para as Praias Brasileiras</h3>
-                                                    <button type="button"><a href="#">Eu quero!</a></button>
-                                                </div>
-                                                </div>
-                                                <div class="card-item">
-                                                    <div class="card-content">
-                                                    <img src="./image/usa.png" alt="viagem">
-                                                        <h3>Pacote para os Estados Unidos</h3>
-                                                        <button type="button"><a href="#">Eu quero!</a></button>
-                                                </div>
-                                                </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <footer>
-        <div class="boxs">
-            <h2>Início</h2>
-            <ul>
-                <li><a href="./index.html">Home</a></li>
-                <li><a href="./teste.html">Experiência	RV</a></li>
-                <li><a href="./contacts.html">Contatos</a></li>
-                <li><a href="./sobrenos.html">Quem somos</a></li>
-            </ul>
-        </div>
-    </footer>
 <body>
-    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Bakari<span>Tour</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menu</button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="#experiencia-rv">Experiência RV</a></li>
+          <li><a href="sobrenos.html">Quem somos</a></li>
+          <li><a href="contacts.html">Contatos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <div class="hero">
+      <div class="container">
+        <h1>Viaje para onde quiser!</h1>
+        <p>Antes de arrumar as malas, conheça o destino em realidade virtual: caminhe pelas ruas, sinta o clima do lugar e escolha o pacote com a certeza de quem já esteve lá.</p>
+        <a class="btn" href="#ofertas">Ver ofertas</a>
+        <a class="btn btn-secundario" href="#experiencia-rv">Conhecer a experiência RV</a>
+        <div class="slider" aria-roledescription="carrossel" aria-label="Destinos em destaque">
+          <div class="slider-track">
+            <figure class="slide"><img src="image/45142202-4f59-421f-be17-8a0b34134dcd.png" alt="Paisagem europeia com arquitetura histórica"><figcaption>Pacote para a Europa</figcaption></figure>
+            <figure class="slide"><img src="image/jamaica.png" alt="Praia caribenha na Jamaica"><figcaption>Pacote para a Jamaica</figcaption></figure>
+            <figure class="slide"><img src="image/praias%20brasil.png" alt="Praia brasileira de águas claras"><figcaption>Praias Brasileiras</figcaption></figure>
+            <figure class="slide"><img src="image/egito.png" alt="Pirâmides do Egito ao entardecer"><figcaption>Pacote para o Egito</figcaption></figure>
+          </div>
+          <button class="slider-btn prev" type="button" aria-label="Slide anterior">‹</button>
+          <button class="slider-btn next" type="button" aria-label="Próximo slide">›</button>
+          <div class="slider-dots"></div>
+        </div>
+      </div>
+    </div>
+    <section id="ofertas">
+      <div class="container">
+        <h2 class="section-title">Ofertas</h2>
+        <p class="section-subtitle">Pacotes completos com passagem, hospedagem e a prévia em realidade virtual incluída, para você viajar sem surpresas.</p>
+        <div class="cards">
+          <article class="card"><img src="image/45142202-4f59-421f-be17-8a0b34134dcd.png" alt="Paisagem europeia com arquitetura histórica" loading="lazy"><div class="card-body"><h3>Pacote para a Europa</h3><p>História, museus e gastronomia em um roteiro clássico pelo Velho Continente.</p><p class="preco">a partir de R$ 3.099 <small>/ pessoa</small></p></div></article>
+          <article class="card"><img src="image/jamaica.png" alt="Praia caribenha na Jamaica" loading="lazy"><div class="card-body"><h3>Pacote para a Jamaica</h3><p>Mar turquesa, reggae e o ritmo tranquilo do Caribe para recarregar as energias.</p><p class="preco">a partir de R$ 2.779 <small>/ pessoa</small></p></div></article>
+          <article class="card"><img src="image/asia.png" alt="Templo tradicional asiático" loading="lazy"><div class="card-body"><h3>Pacote para a Ásia</h3><p>Tradição e tecnologia lado a lado, dos templos milenares às cidades do futuro.</p><p class="preco">a partir de R$ 2.559 <small>/ pessoa</small></p></div></article>
+          <article class="card"><img src="image/egito.png" alt="Pirâmides do Egito ao entardecer" loading="lazy"><div class="card-body"><h3>Pacote para o Egito</h3><p>Pirâmides, o rio Nilo e cinco mil anos de história esperando por você.</p><p class="preco">a partir de R$ 2.559 <small>/ pessoa</small></p></div></article>
+          <article class="card"><img src="image/praias%20brasil.png" alt="Praia brasileira de águas claras" loading="lazy"><div class="card-body"><h3>Praias Brasileiras</h3><p>Do Nordeste ao Sul, o melhor do nosso litoral com pé na areia e água de coco.</p><p class="preco">a partir de R$ 399 <small>/ pessoa</small></p></div></article>
+          <article class="card"><img src="image/usa.png" alt="Cidade dos Estados Unidos à noite" loading="lazy"><div class="card-body"><h3>Estados Unidos</h3><p>Parques, compras e as cidades que você só viu nos filmes, agora de perto.</p><p class="preco">a partir de R$ 2.999 <small>/ pessoa</small></p></div></article>
+        </div>
+      </div>
+    </section>
+    <section id="experiencia-rv">
+      <div class="container">
+        <div class="rv">
+          <div>
+            <h2>Experiência em Realidade Virtual</h2>
+            <p>Nossa proposta é simples: você visita o destino antes de viajar. Com óculos de realidade virtual, explore o hotel, a praia e os pontos turísticos como se já estivesse lá — e só feche o pacote quando tiver certeza.</p>
+            <p><a class="btn" href="contacts.html">Agendar minha prévia em RV</a></p>
+          </div>
+          <ul>
+            <li>Tour virtual pelo hotel e pelo quarto</li>
+            <li>Passeio pelos principais pontos turísticos</li>
+            <li>Comparação de destinos lado a lado</li>
+            <li>Sem custo para quem fecha o pacote</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>BakariTour</strong> — Viaje para onde quiser!</p>
+      <p>Projeto acadêmico desenvolvido pela Squad 1 do Senac: Rayssa Moura, Gabriel da Silva Rocha, Ramon Souza e Andre Carlos.</p>
+      <p><a href="sobrenos.html">Quem somos</a> · <a href="contacts.html">Contatos</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
