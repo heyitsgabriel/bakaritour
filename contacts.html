@@ -1,84 +1,75 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="contacts.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora&display=swap" rel="stylesheet">
-<script src="contacts.js" defer>/*defer faz o html carregar primeiro depois executa java*/</script>
-    
-<title>Contatos</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contatos — fale com a BakariTour e agende sua prévia em realidade virtual.">
+  <title>Contatos — BakariTour</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <input type="checkbox" id="check">
-        <label for="check">
-            <ion-icon name="menu" id="btn"></ion-icon>
-            <ion-icon name="menu"id="cancel"></ion-icon>
-        </label>
-        <div class="barra">
-            <a href="index.html" class="active">
-            <ion-icon name="home-outline"></ion-icon>
-            <span>Menu</span>
-        </a>
-        <a href="teste.html" class="active">
-            <ion-icon name="glasses-outline"></ion-icon>
-            <span>Experiência RV</span>
-        </a>
-        <a href="contacts.html" class="active">
-            <ion-icon name="chatbubbles-outline"></ion-icon>
-            <span>Contatos</span>
-        </a>
-        <a href="sobrenos.html" class="active">
-            <ion-icon name="help-outline"></ion-icon>
-            <span>Quem somos</span>
-        </a>
-        </div>
-        <input type="checkbox" id="check">
-        <label for="check">
-            <ion-icon name="menu" id="btn"></ion-icon>
-            <ion-icon name="menu"id="cancel"></ion-icon>
-        </label>
-
-<hr>
-
-
-
-<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
-<center><form id="comentarios" action="" method="get">
-     <div class="caixadial"> 
-    <label for="nome">Nome:</em></label>
-    <input type="text" id=nome placeholder="Digite seu nome" name="nome" required>
-</div><br>
-<div class="caixadial2"> 
-    <label for="email">E-mail:</label>
-    <input type="email" id='email' placeholder="Digite seu E-mail" name="email" required>
-</div><br>
-<div class="caixadial2"> 
-    <label for="texto">Fale Conosco:</label>
-    <input id="texto" placeholder="escreva para nossa equipe" maxlength="500" name="texto" required>
-</div><br>
-<input type="submit" id="send" value="enviar"> 
-</form></center>
-
-<center><img class="akihabara" src="./image/Contatos.jpg" width="200"px height="200"px></center></div>
-<footer>
-    <div class="boxs">
-        <h2>Início</h2>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Bakari<span>Tour</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menu</button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
         <ul>
-            <li><a href="./index.html">Home</a></li>
-            <li><a href="./teste.html">Experiência	RV</a></li>
-            <li><a href="./contacts.html">Contatos</a></li>
-            <li><a href="./sobrenos.html">Quem somos</a></li>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="index.html#experiencia-rv">Experiência RV</a></li>
+          <li><a href="sobrenos.html">Quem somos</a></li>
+          <li><a href="contacts.html" aria-current="page">Contatos</a></li>
         </ul>
+      </nav>
     </div>
-</footer>
+  </header>
+  <main id="conteudo">
+    <section>
+      <div class="container">
+        <h1 class="section-title">Contatos</h1>
+        <p class="section-subtitle">Fale conosco: conte para onde você quer ir e agende sua prévia em realidade virtual. Respondemos em até um dia útil.</p>
+        <div class="contato-grid">
+          <form id="form-contato" novalidate>
+            <div class="campo">
+              <label for="nome">Nome</label>
+              <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome completo" aria-describedby="erro-nome">
+              <p class="erro" id="erro-nome" hidden></p>
+            </div>
+            <div class="campo">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" aria-describedby="erro-email">
+              <p class="erro" id="erro-email" hidden></p>
+            </div>
+            <div class="campo">
+              <label for="destino">Destino de interesse</label>
+              <select id="destino" name="destino" aria-describedby="erro-destino">
+                <option value="">Selecione um destino…</option>
+                <option>Europa</option><option>Jamaica</option><option>Ásia</option><option>Egito</option>
+                <option>Praias Brasileiras</option><option>Estados Unidos</option>
+                <option>Ainda não sei — quero a prévia em RV</option>
+              </select>
+              <p class="erro" id="erro-destino" hidden></p>
+            </div>
+            <div class="campo">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte como seria sua viagem dos sonhos…" aria-describedby="erro-mensagem"></textarea>
+              <p class="erro" id="erro-mensagem" hidden></p>
+            </div>
+            <p class="sucesso" role="status" hidden></p>
+            <button class="btn" type="submit">Enviar mensagem</button>
+          </form>
+          <img src="image/Contatos.jpg" alt="Atendimento da BakariTour ajudando um viajante a planejar a viagem">
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>BakariTour</strong> — Viaje para onde quiser!</p>
+      <p>Projeto acadêmico desenvolvido pela Squad 1 do Senac: Rayssa Moura, Gabriel da Silva Rocha, Ramon Souza e Andre Carlos.</p>
+      <p><a href="index.html">Início</a> · <a href="sobrenos.html">Quem somos</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
